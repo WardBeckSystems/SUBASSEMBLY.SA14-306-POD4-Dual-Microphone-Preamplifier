@@ -13,7 +13,7 @@ Ward-Beck Systems sub-assembly SA14-306. A circuit-board assembly used inside mo
 
 ## Boards
 
-- `14-306 - POD4 DUAL MICROPHONE PRAMPLIFIER`
+- [14-306 - POD4 DUAL MICROPHONE PRAMPLIFIER](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-306%20-%20POD4%20DUAL%20MICROPHONE%20PRAMPLIFIER/)
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
